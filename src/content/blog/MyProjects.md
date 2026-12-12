@@ -69,5 +69,5 @@ GHS颜色管理（GHS Color）：[https://color.ghs.red](https://color.ghs.red)
 
 ### **网页项目：**
 
-Vercel CDN官网（[Fgaoxing](https://www.yt-blog.top/)）：[https://vercel-cdn-ten.vercel.app](https://vercel-cdn-ten.vercel.app/)  
+Vercel CDN官网（[Fgaoxing](https://blog.fgx0.cn/)）：[https://vercel-cdn-ten.vercel.app](https://vercel-cdn-ten.vercel.app/)  
 O3 CDN官网（Lemon）：[http://cdn.teamoo.club](http://cdn.teamoo.club/)

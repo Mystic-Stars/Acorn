@@ -18,7 +18,7 @@ author: 'Mystic Stars'
 
 ## **¶**版权声明
 
-本文为博客转载文章，原文为[Fgaoxing](https://github.com/Fgaoxing)的[推一下 Vercel 加速节点 - Fgaoxing_Fgaoxing的个人博客 (yt-blog.top)](https://www.yt-blog.top/9952/)。
+本文为博客转载文章，原文为[Fgaoxing](https://github.com/Fgaoxing)的[推一下 Vercel 加速节点 - Fgaoxing_Fgaoxing的个人博客 (fgx0.cn)](https://blog.fgx0.cn/9952/)。
 
 已经原作者许可，同时，我在此基础上做了细微修改。
 
@@ -37,13 +37,13 @@ Vercel 不仅可以部署 Hexo 博客，还能部署很多服务。
 
 ## **¶**食用方法
 
-将原来解析至`cname.vercel.com`改为`vercel.cdn.yt-blog.top`
+将原来解析至`cname.vercel.com`改为`vercel.cdn.fgx0.cn`
 
-> 我没有图床所以直接复制杜老师的，但是注意，两个CNAME速度有差距，这个CNAME对应[https://vercel-cyfan.yt-blog.top/](https://vercel-cyfan.yt-blog.top/)，这主要是由于104.199.217.228只有电信快，18.162.37.140相对不稳定，但联通和移动快，大部分Vercel节点都是联通和移动快。vercel.cdn.yt-blog.top使用了更多的IP确保在一台出现问题后不会有太面积影响，但灵感来自vercel.cdn.cyfan.top
+> 我没有图床所以直接复制杜老师的，但是注意，两个CNAME速度有差距，这个CNAME对应[https://vercel-cyfan.fgx0.cn/](https://vercel-cyfan.fgx0.cn/)，这主要是由于104.199.217.228只有电信快，18.162.37.140相对不稳定，但联通和移动快，大部分Vercel节点都是联通和移动快。vercel.cdn.fgx0.cn使用了更多的IP确保在一台出现问题后不会有太面积影响，但灵感来自vercel.cdn.cyfan.top
 
 ![图片](/images/posts/speed-vercel/669-1-72711a8a469e.webp)图片
 
-可访问[Vercel CDN (vercel.cdn.yt-blog.top)](https://vercel.cdn.yt-blog.top/)查看
+可访问[Vercel CDN (vercel.cdn.fgx0.cn)](https://vercel.cdn.fgx0.cn/)查看
 
 ## **¶**加速原理
 
@@ -52,7 +52,7 @@ Vercel
 
 Vercel 的 Anycast 会自动将节点解析至距离最近的香港服务器，但如果手动解析则太过麻烦。
 
-`vercel.cdn.yt-blog.top`经过不断测速（大约消耗了200MB流量）手动解析，并通过 D
+`vercel.cdn.fgx0.cn`经过不断测速（大约消耗了200MB流量）手动解析，并通过 D
 监控检查状态，无法访问时会及时暂停节点。使用时自动解析至附近可用节点，尽可能的选择优质节点。
 
 这更加类似于CF自选IP，而不是真正的节点，节点IP基于Cyfan的[Vercel All IP (github.com)](https://gist.github.com/ChenYFan/fc2bd4ec1795766f2613b52ba123c0f8)
